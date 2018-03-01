@@ -5,4 +5,4 @@
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
 # lancer le server shiny
 `sudo service shiny-server start`
-# http://<nom ou adresse IP de votre machine serveur>:3838/
+> http://<nom ou adresse IP de votre machine serveur>:3838/
