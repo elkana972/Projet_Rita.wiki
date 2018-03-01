@@ -1,6 +1,6 @@
 `sudo apt-get install r-base`
 <br>
-installer les différents packages que nous utiliserons pour cette application, c'est le fichier installation.R " le dossier R"
+installer les différents packages que nous utiliserons pour cette application,pour cela il executer le fichier installation.R présent dans le dossier R
 <br> 
 `sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""`
 <br>
