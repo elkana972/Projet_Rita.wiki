@@ -8,7 +8,12 @@
 <br>
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
 <br>
+ne pas oublier de changer le nom de l’utilisateur dans le fichier
+<br>
+`/etc/shiny-server/shiny-server.conf`
+<br>
  lancer le server shiny
+<br>
 `sudo service shiny-server start`
 <br>
 http://nom ou adresse IP de votre machine serveur:3838/
