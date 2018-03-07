@@ -74,8 +74,11 @@ Installer tmap pour les cartes(SIG)
 <br>
 Install fundamental spatial libraries (needed for sf, sp, rgdal, rgeos)
 <br>
+
 `sudo add-apt-repository ppa:ubuntugis/ubuntugis-unstable`
+
 `sudo apt-get update`
+
 `sudo apt-get install libudunits2-dev libgdal-dev libgeos-dev libproj-dev`
 
 Install v8, needed for the R package V8 which reverse imports geojsonio and rmapshaper -> tmaptools -> tmap
