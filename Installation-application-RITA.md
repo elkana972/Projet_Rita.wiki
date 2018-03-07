@@ -1,24 +1,37 @@
 `sudo apt-get install r-base`
 <br> 
 # Installation de shiny server
+<br> 
 `sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""`
+<br> 
 `sudo apt-get install gdebi-core`
+<br> 
 `wget https://download3.rstudio.org/ubuntu-12.04/x86_64/shiny-server-1.5.6.875-amd64.deb`
+<br> 
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
 #
-Installation rstudio
+# Installation rstudio
 <br>
 `sudo apt-get install gdebi-core`
 <BR>
 `wget https://download1.rstudio.org/rstudio-1.0.44-amd64.deb`
 <br>
 `sudo gdebi rstudio-1.0.44-amd64.deb`
-<br>
-Installation github
-<BR>
+#
+#Installation github
 `sudo apt-get install git`
 <BR>
-Installation de l'application web
+Commandes pour envoyer les modifications sur github
+<BR>
+`sudo git add .`
+<br>
+`sudo git commit -a`
+<BR>
+`sudo git push `
+<br>
+#
+
+# Installation de l'application web
 <BR>
 `cd /srv/shiny-server/sample-apps`
 <br>
@@ -28,15 +41,9 @@ Installation de l'application web
 <br>
 `sudo chmod -R 777 Projet_Rita/`
 <br>
-Commandes pour envoyer les modifications sur github
-<BR>
-`sudo git add .`
-<br>
-`sudo git commit -a`
-<BR>
-`sudo git push `
-<br>
-Installations des différents paquets pour faire de la cartographie
+#
+
+# Installations des différents paquets pour faire de la cartographie
 <br>
 `sudo apt-get install libudunits2-dev`
 <BR>
@@ -98,26 +105,37 @@ Other libraries
 <br>
 `sudo apt-get install libcairo2-dev`
 <br>
+#
 
+# Executer les commandes suivantes dans R 
 install.packages("devtools")
-install_github("mtennekes/tmaptools")
-install_github("mtennekes/tmap")
-#
-install.packages("Rcpp")
-#
-install.packages("shinyjs")
-
-# creer un dossier avec le nom 
-data_rita/
-
-
-
-ne pas oublier de changer le nom de l’utilisateur dans le fichier
 <br>
-`/etc/shiny-server/shiny-server.conf`
+install_github("mtennekes/tmaptools")
+<br>
+install_github("mtennekes/tmap")
+<br>
+install.packages("Rcpp")
+<br>
+install.packages("shinyjs")
+<br>
+executer le fichier installation.R présent dans le dossier R, pour savoir si toutes les installations sont réussies cette  fonction doit nous renvoyer 0 comme résultat  sum(unlist(g))-length(packs)
+
+#
+
+# Base de données
+creer un dossier avec le nom data_rita/ à la racine du dossier personnel
+<br>
+`cd ~`
+#
+
+Dans le fichier shiny-server.conf modidier shiny avec le nom de l'utilisateur exemple (run_as lesmond; )
+<br>
+`sudo gedit /etc/shiny-server/shiny-server.conf`
 <br>
  lancer le server shiny
 <br>
 `sudo service shiny-server start`
 <br>
-http://nom ou adresse IP de votre machine serveur:3838/
+http://nom ou adresse IP de votre machine serveur:3838/sample-apps/ 
+<br>
+exemple http://localhost:3838/sample-apps/Projet_Rita/R/app_index/
