@@ -1,6 +1,6 @@
 `sudo apt-get install r-base`
 <br> 
-# Installation de shiny server
+# Installation de shiny server#
 <br> 
 sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""
 <br> 
