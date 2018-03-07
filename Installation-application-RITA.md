@@ -101,22 +101,35 @@ Other libraries
 `sudo apt-get install libcairo2-dev`
 
 # Executer les commandes suivantes dans R 
+
 `install.packages("devtools")`
+
 `install_github("mtennekes/tmaptools")`
+
 `install_github("mtennekes/tmap")`
+
 `install.packages("Rcpp")`
+
 `install.packages("shinyjs")`
+
 executer le fichier installation.R présent dans le dossier R, pour savoir si toutes les installations sont réussies cette  fonction doit nous renvoyer 0 comme résultat  sum(unlist(g))-length(packs)
 
 
 
 # Base de données
+
 creer un dossier avec le nom data_rita/ à la racine du dossier personnel
+
 `cd ~`
+
 Dans le fichier shiny-server.conf modidier shiny avec le nom de l'utilisateur exemple (run_as lesmond; )
+
 `sudo gedit /etc/shiny-server/shiny-server.conf`
+
  lancer le server shiny
+
 `sudo service shiny-server start`
+
 http://nom ou adresse IP de votre machine serveur:3838/sample-apps/ 
 <br>
 exemple http://localhost:3838/sample-apps/Projet_Rita/R/app_index/
