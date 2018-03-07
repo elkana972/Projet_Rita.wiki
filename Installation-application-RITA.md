@@ -1,15 +1,11 @@
 `sudo apt-get install r-base`
 <br> 
-Installation de shiny server
-<br>
+# Installation de shiny server
 `sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""`
-<br>
 `sudo apt-get install gdebi-core`
-<br>
 `wget https://download3.rstudio.org/ubuntu-12.04/x86_64/shiny-server-1.5.6.875-amd64.deb`
-<br>
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
-<br>
+#
 Installation rstudio
 <br>
 `sudo apt-get install gdebi-core`
@@ -106,11 +102,8 @@ Other libraries
 install.packages("devtools")
 install_github("mtennekes/tmaptools")
 install_github("mtennekes/tmap")
-
 #
 install.packages("Rcpp")
-
-
 #
 install.packages("shinyjs")
 
