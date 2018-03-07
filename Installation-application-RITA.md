@@ -2,7 +2,7 @@
 <br> 
 # Installation de shiny server
 <br> 
-`sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""`
+sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""
 <br> 
 `sudo apt-get install gdebi-core`
 <br> 
