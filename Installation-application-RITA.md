@@ -20,8 +20,10 @@
 
 ### Install RStudio from debian package
 `sudo gdebi rstudio-1.0.44-amd64.deb`
-<br> 
+
+
 #Installation github
+
 `sudo apt-get install git`
 
 ### Commandes pour envoyer les modifications sur github
