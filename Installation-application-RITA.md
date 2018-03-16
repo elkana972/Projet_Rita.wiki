@@ -8,15 +8,17 @@
 ### Install gdebi package (useful for installing debian packages)
 `sudo apt-get install gdebi-core`
 
-### Install Shiny server
+### Download Shiny server debian package
 `wget https://download3.rstudio.org/ubuntu-12.04/x86_64/shiny-server-1.5.6.875-amd64.deb`
 
+### Install Shiny server from debian package
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
 
 # Installation rstudio
-
+### Download RStudio debian package
 `wget https://download1.rstudio.org/rstudio-1.0.44-amd64.deb`
 
+### Install RStudio from debian package
 `sudo gdebi rstudio-1.0.44-amd64.deb`
 
 #Installation github
