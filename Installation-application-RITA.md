@@ -20,11 +20,11 @@
 
 ### Install RStudio from debian package
 `sudo gdebi rstudio-1.0.44-amd64.deb`
-
+<br> 
 #Installation github
 `sudo apt-get install git`
 
-Commandes pour envoyer les modifications sur github
+### Commandes pour envoyer les modifications sur github
 
 `sudo git add .`
 
@@ -33,13 +33,13 @@ Commandes pour envoyer les modifications sur github
 `sudo git push`
 
 
-# Installation de l'application web
+### Installation de l'application web
 
 `cd /srv/shiny-server/sample-apps`
 
 `sudo git clone https://github.com/elkana972/Projet_Rita.git`
 
-donner les droits
+### Donner les droits
 
 `sudo chmod -R 777 Projet_Rita/`
 
