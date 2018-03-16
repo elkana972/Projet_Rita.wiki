@@ -10,6 +10,7 @@
 
 ### Install Shiny server
 `wget https://download3.rstudio.org/ubuntu-12.04/x86_64/shiny-server-1.5.6.875-amd64.deb`
+
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
 
 # Installation rstudio
