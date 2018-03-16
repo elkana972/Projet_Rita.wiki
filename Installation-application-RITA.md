@@ -22,11 +22,11 @@
 `sudo gdebi rstudio-1.0.44-amd64.deb`
 
 
-#Installation github
+# Install github
 
 `sudo apt-get install git`
 
-### Commandes pour envoyer les modifications sur github
+### Github push/pull commands
 
 `sudo git add .`
 
@@ -35,13 +35,14 @@
 `sudo git push`
 
 
-### Installation de l'application web
+### Installing shiny apps from github repository
 
 `cd /srv/shiny-server/sample-apps`
 
 `sudo git clone https://github.com/elkana972/Projet_Rita.git`
 
-### Donner les droits
+
+### Give rights to github repository
 
 `sudo chmod -R 777 Projet_Rita/`
 
