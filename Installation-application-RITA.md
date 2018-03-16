@@ -2,11 +2,13 @@
 `sudo apt-get install r-base`
 <br> 
 # Installation de shiny server
-## Install Shiny package after launching R consol
+### Install Shiny package after launching R consol
 `sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""`
 
+### Install gdebi package (useful for installing debian packages)
 `sudo apt-get install gdebi-core`
 
+### Install RStudio IDE
 `wget https://download3.rstudio.org/ubuntu-12.04/x86_64/shiny-server-1.5.6.875-amd64.deb`
 
 `sudo gdebi shiny-server-1.5.6.875-amd64.deb`
