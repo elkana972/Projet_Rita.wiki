@@ -1,7 +1,8 @@
+# Install R
 `sudo apt-get install r-base`
 <br> 
 # Installation de shiny server
-
+## Install Shiny package after launching R consol
 `sudo su - \-c "R -e \"install.packages('shiny', repos='https://cran.rstudio.com/')\""`
 
 `sudo apt-get install gdebi-core`
