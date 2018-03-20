@@ -46,13 +46,8 @@
 
 `sudo chmod -R 777 Projet_Rita/`
 
-# Installations des différents paquets pour faire de la cartographie
 
-`sudo apt-get install libudunits2-dev`
-
-`sudo apt-get update && sudo apt-get install libgdal-dev libproj-dev`
-
-Installer java
+# Installer java
 
 `sudo apt-get install default-jre`
 
@@ -75,6 +70,13 @@ Copy the path from your preferred installation and then open /etc/environment us
 `source /etc/environment`
 
 `echo $JAVA_HOME`
+
+# Install cartography necessary packages and tools
+
+`sudo apt-get install libudunits2-dev`
+
+`sudo apt-get update && sudo apt-get install libgdal-dev libproj-dev`
+
 
 Installer tmap pour les cartes(SIG)
 <br>
