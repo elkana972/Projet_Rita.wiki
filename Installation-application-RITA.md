@@ -47,7 +47,7 @@
 `sudo chmod -R 777 Projet_Rita/`
 
 
-# Installer java
+# Install java
 
 `sudo apt-get install default-jre`
 
