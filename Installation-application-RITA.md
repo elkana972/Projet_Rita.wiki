@@ -115,10 +115,15 @@ Other libraries
 Executer les commandes suivantes dans R 
 
 `install.packages("devtools")`
+
 `library(devtools)`
+
 `install_github("mtennekes/tmaptools")`
+
 `install_github("mtennekes/tmap")`
+
 `install.packages("Rcpp")`
+
 `install.packages("shinyjs")`
 
 executer le fichier installation.R présent dans le dossier R, pour savoir si toutes les installations sont réussies cette  fonction doit nous renvoyer 0 comme résultat  sum(unlist(g))-length(packs)
