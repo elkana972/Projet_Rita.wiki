@@ -113,14 +113,23 @@ Other libraries
 
 Instal rgdal
 `sudo add-apt-repository 'deb https://mirror.ibcp.fr/pub/CRAN/bin/linux/ubuntu xenial/' `
+
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9`
+
 `sudo apt-get update`
+
 `sudo apt-get install libgdal1-dev libproj-dev libgeos-dev`
-`sudo add-apt-repository 'deb http://ppa.launchpad.net/ubuntugis/ppa/ubuntu xenial main' `
+
+`sudo add-apt-repository 'deb http://ppa.launchpad.net/ubuntugis/ppa/ubuntu xenial main'`
+
 `sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 314DF160`
+
 `sudo apt update`
+
 `sudo apt upgrade`
+
 `sudo apt-get install r-base-core`
+
 
 # Install R necessary packages
 Executer les commandes suivantes dans R 
