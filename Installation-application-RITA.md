@@ -61,11 +61,11 @@
 
 `sudo update-alternatives --config java`
 
-Copy the path from your preferred installation and then open /etc/environment using nano or your favorite text editor.
+Open /etc/environment using nano or your favorite text editor.
 
 `sudo gedit /etc/environment`
 
-`JAVA_HOME="/usr/lib/jvm/java-8-oracle/jre/bin/java"`
+Paste the path from your preferred installation (e.g. `JAVA_HOME="/usr/lib/jvm/java-8-oracle/jre/bin/java"` after the first line.
 
 `source /etc/environment`
 
@@ -110,6 +110,17 @@ Other libraries
 `sudo apt-get install libssl-dev`
 
 `sudo apt-get install libcairo2-dev`
+
+Instal rgdal
+`sudo add-apt-repository 'deb https://mirror.ibcp.fr/pub/CRAN/bin/linux/ubuntu xenial/' `
+`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9`
+`sudo apt-get update`
+`sudo apt-get install libgdal1-dev libproj-dev libgeos-dev`
+`sudo add-apt-repository 'deb http://ppa.launchpad.net/ubuntugis/ppa/ubuntu xenial main' `
+`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 314DF160`
+`sudo apt update`
+`sudo apt upgrade`
+`sudo apt-get install r-base-core`
 
 # Install R necessary packages
 Executer les commandes suivantes dans R 
