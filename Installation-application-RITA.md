@@ -164,6 +164,22 @@ Dans le fichier shiny-server.conf modidier shiny avec le nom de l'utilisateur ex
 
 `sudo service shiny-server start`
 
+# Pull new version
+
+Remove old files
+
+`sudo rm -R Projet_Rita/`
+
+Pull new ones
+
+`sudo git clone https://github.com/elkana972/Projet_Rita.git`
+
+Give rights
+
+`sudo chmod -R 777 Projet_Rita/`
+
+
+
 http://nom ou adresse IP de votre machine serveur:3838/sample-apps/ 
 <br>
 exemple http://localhost:3838/sample-apps/Projet_Rita/R/app_index/
