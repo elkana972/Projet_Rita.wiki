@@ -166,6 +166,11 @@ Dans le fichier shiny-server.conf modidier shiny avec le nom de l'utilisateur ex
 
 # Pull new version
 
+Get into the right directory
+
+`cd /srv/shiny-server/sample-apps/`
+
+
 Remove old files
 
 `sudo rm -R Projet_Rita/`
